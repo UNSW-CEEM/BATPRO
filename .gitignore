@@ -9,6 +9,11 @@ wheels/
 # Virtual environments
 .venv
 
+# Test coverage output (from `pytest --cov`)
+.coverage
+.coverage.*
+htmlcov/
+
 # Notes and scratch
 notes/
 
