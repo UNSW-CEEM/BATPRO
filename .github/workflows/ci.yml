@@ -42,3 +42,16 @@ jobs:
         run: uv sync --locked
       - name: Run tests with coverage
         run: uv run pytest --cov
+
+  ci-passed:
+    name: CI passed
+    # always() makes this job run even when an earlier job fails, so that it can
+    # fail too. Otherwise GitHub skips it, and counts this skipped required check
+    # as passing. Jobs that were skipped on purpose don't fail this one.
+    if: always()
+    needs: [lint, test]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if any earlier job failed or was cancelled
+        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: exit 1
