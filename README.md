@@ -4,7 +4,7 @@
 
 Model how home batteries perform under different retail offers, network tariffs and VPP operation.
 
-> **Status:** early development. batpro isn't ready to use yet, and its features and interfaces will change.
+> **Status:** early development. BATPRO isn't ready to use yet, and its features and interfaces will change.
 
 ## What it will do
 
@@ -16,7 +16,7 @@ Model how home batteries perform under different retail offers, network tariffs 
 
 ## Installation
 
-batpro hasn't been released yet. To set up a development copy, see [CONTRIBUTING.md](CONTRIBUTING.md).
+BATPRO hasn't been released yet. To set up a development copy, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contributing
 
@@ -35,4 +35,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, checks and coding 
 
 ## Licence
 
-batpro is released under the [MIT License](LICENSE).
+BATPRO is released under the [MIT License](LICENSE).

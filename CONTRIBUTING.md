@@ -1,4 +1,4 @@
-# Contributing to batpro
+# Contributing to BATPRO
 
 ## Development setup
 
@@ -7,7 +7,7 @@ You'll need [uv](https://docs.astral.sh/uv/) and git.
 ```bash
 git clone https://github.com/UNSW-CEEM/BATPRO.git
 cd BATPRO
-uv sync                    # create .venv and install batpro with the dev tools
+uv sync                    # create .venv and install the package with the dev tools
 uv run pre-commit install  # run the checks automatically on each commit
 ```
 
@@ -31,7 +31,7 @@ GitHub Actions runs the same pre-commit checks on every push to `main` and every
 
 Add runtime dependencies with `uv add <package>`, and dev tools with `uv add --dev <package>`. Commit `uv.lock` together with `pyproject.toml`.
 
-batpro is MIT licensed, so required dependencies must have permissive licences.
+BATPRO is MIT licensed, so required dependencies must have permissive licences.
 
 If you upgrade ruff, set the ruff `rev` in `.pre-commit-config.yaml` to the same version.
 

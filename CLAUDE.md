@@ -1,6 +1,6 @@
-# batpro
+# BATPRO
 
-A Python package for modelling how home batteries perform under different retail offers, network tariffs and VPP operation. The project is at the setup stage, with no model code yet. An existing model codebase is being reviewed before it moves in.
+BATPRO (battery price-responsive operation) is a Python package, imported as `batpro`, for modelling how home batteries perform under different retail offers, network tariffs and VPP operation. The project is at the setup stage, with no model code yet. An existing model codebase is being reviewed before it moves in.
 
 Planned layers, each built on the one below: the core package API, then a CLI and scripts, then a local browser UI. Everything runs on the user's own computer.
 
