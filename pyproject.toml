@@ -1,7 +1,7 @@
 [project]
 name = "batpro"
 version = "0.1.0"
-description = "Add your description here"
+description = "Model how home batteries perform under different retail offers, network tariffs and VPP operation."
 readme = "README.md"
 authors = [
     { name = "EllieKallmier", email = "61219730+EllieKallmier@users.noreply.github.com" }
@@ -29,7 +29,17 @@ select = [
     "I",               # sort and group imports
     "B",               # flake8-bugbear: common bug patterns, e.g. mutable default arguments
     "UP",              # pyupgrade: use modern syntax for our minimum Python version
+    "D",               # pydocstyle: docstrings present and formatted (Google style)
 ]
+ignore = [
+    "D107",  # Google style documents __init__ arguments in the class docstring
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
