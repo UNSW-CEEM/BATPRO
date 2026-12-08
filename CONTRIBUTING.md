@@ -5,8 +5,8 @@
 You'll need [uv](https://docs.astral.sh/uv/) and git.
 
 ```bash
-git clone <repo-url>
-cd batpro
+git clone https://github.com/UNSW-CEEM/BATPRO.git
+cd BATPRO
 uv sync                    # create .venv and install batpro with the dev tools
 uv run pre-commit install  # run the checks automatically on each commit
 ```

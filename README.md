@@ -1,8 +1,6 @@
 # BATPRO - battery price-responsive operation
 
-<!-- TODO: CI badge once the repo URL is known:
-[![CI](https://github.com/<org>/batpro/actions/workflows/ci.yml/badge.svg)](https://github.com/<org>/batpro/actions/workflows/ci.yml)
--->
+[![CI](https://github.com/UNSW-CEEM/BATPRO/actions/workflows/ci.yml/badge.svg)](https://github.com/UNSW-CEEM/BATPRO/actions/workflows/ci.yml)
 
 Model how home batteries perform under different retail offers, network tariffs and VPP operation.
 
