@@ -37,4 +37,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, checks and coding 
 
 ## Licence
 
-To be confirmed.
+batpro is released under the [MIT License](LICENSE).

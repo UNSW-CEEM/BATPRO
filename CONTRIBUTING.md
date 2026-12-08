@@ -31,6 +31,8 @@ GitHub Actions runs the same pre-commit checks on every push to `main` and every
 
 Add runtime dependencies with `uv add <package>`, and dev tools with `uv add --dev <package>`. Commit `uv.lock` together with `pyproject.toml`.
 
+batpro is MIT licensed, so required dependencies must have permissive licences.
+
 If you upgrade ruff, set the ruff `rev` in `.pre-commit-config.yaml` to the same version.
 
 ## Docstrings and comments
