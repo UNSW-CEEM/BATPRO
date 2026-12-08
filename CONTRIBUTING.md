@@ -39,7 +39,7 @@ Docstrings in this repo use [Google style](https://google.github.io/styleguide/p
 - Don't repeat types in `Args` or `Returns`: the type hints already give them.
 - Give units for every physical quantity where first mentioned in a docstring (kW, kWh, $/kWh).
 - State the sign convention wherever positive and negative values mean different things, such as charging and discharging, or import and export.
-- Add an `I/O Example` whenever the structure of input data (e.g. DataFrames, dicts) matters. Show a small typed example of each input and of the result, with `# comments` on any rows that need explaining.
+- Add an `I/O Example` whenever the structure of input data (e.g. DataFrames, dicts) matters. Show a small written-out example of each input and of the result, with `# comments` on any rows that need explaining.
 - Public functions need a full docstring. Private helpers (names starting with `_`) only need a short (one-line is usually fine) summary, plus an `I/O Example` if it helps. The exception is a helper that is called from several places or takes flexible arguments: give it a full docstring, with an example that shows the general case.
 
 ```python
