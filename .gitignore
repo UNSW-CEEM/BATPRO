@@ -19,6 +19,7 @@ notes/
 
 # Claude local files
 .claude/
+CLAUDE.local.md
 
 # OS-generated files
 .DS_Store
