@@ -25,6 +25,8 @@ uv run pre-commit install  # run the checks automatically on each commit
 
 When you commit, the pre-commit hooks run ruff and some basic file checks on the staged files. The tests are not part of the hooks, so run them yourself before opening a pull request.
 
+GitHub Actions runs the same pre-commit checks on every push to `main` and every pull request. It also runs the tests on Linux, macOS and Windows, with each Python version from 3.12 to 3.15. The workflow is in `.github/workflows/ci.yml`.
+
 ## Dependencies
 
 Add runtime dependencies with `uv add <package>`, and dev tools with `uv add --dev <package>`. Commit `uv.lock` together with `pyproject.toml`.
